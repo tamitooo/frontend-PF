@@ -1,6 +1,6 @@
 # Frontend PF - Tienda online
 
-Frontend de una tienda online desarrollado como proyecto final de curso.
+Frontend de una tienda online desarrollado como proyecto del curso Cloud Computing.
 
 ## Funcionalidades
 
